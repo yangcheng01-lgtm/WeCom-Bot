@@ -1,0 +1,17 @@
+{
+  "name": "wecom-codex-aibot",
+  "version": "1.0.0",
+  "description": "Enterprise WeCom intelligent bot bridge for Codex CLI",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "keywords": ["wecom", "codex", "aibot"],
+  "author": "yangcheng01-lgtm",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@wecom/aibot-node-sdk": "^1.0.7",
+    "dotenv": "^17.4.2"
+  }
+}
